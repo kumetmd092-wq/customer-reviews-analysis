@@ -4,6 +4,7 @@ This project analyzes customer satisfaction with mobile banking apps for three E
 - Commercial Bank of Ethiopia (CBE)
 - Bank of Abyssinia (BOA)
 - Dashen Bank
+
 The pipeline scrapes Google Play reviews, cleans and processes the data, performs sentiment and thematic NLP analysis, and generates insights for Omega Consultancy.
 Pipeline Steps
 1. Scraping: Collect reviews from Google Play Store.
